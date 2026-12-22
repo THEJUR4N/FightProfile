@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+*.iso
+*.gci
+*.dol
+*.bin
+*.wav
+*.asf
+*.png
+*.jpg
+*.jsonl
